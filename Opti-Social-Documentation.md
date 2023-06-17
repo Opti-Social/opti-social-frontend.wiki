@@ -1,5 +1,3 @@
-# Opti Social Documentation
-
 ## Frontend
 
 - Code: https://github.com/Opti-Social/opti-social-frontend 

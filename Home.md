@@ -1,3 +1,5 @@
+# Opti Social Documentation
+
 ## Frontend
 
 - Code: https://github.com/Opti-Social/opti-social-frontend 
@@ -27,4 +29,4 @@ For the `.op` domain docs please refer to the Punk Domains documentation: https:
 
 --
 
-_Note that all code under product names Opti Social, Iggy, and Punk Domains, has been developed by the Punk Domains core team. Why so many names? Punk Domains is the name of the naming protocol that we developed. Iggy is an umbrella name for our Web3 Social tools meant for developers (not end users). And Opti Social is a frontend product for end users._
+_Note that the code under product names Opti Social, Iggy, and Punk Domains, has been developed by the Punk Domains core team. Why so many names? Punk Domains is the name of the naming protocol that we developed. Iggy is an umbrella name for our Web3 Social tools meant for developers (not end users). And Opti Social is a frontend product for end users._

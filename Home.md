@@ -24,3 +24,9 @@ _To be deployed_
 - [IggyPostMinter.sol](IggyPostMinter.sol): Smart contract that contains logic for minting post NFTs based on the IggyPostNft1155.sol contract
 - [IggyPostMetadata.sol](IggyPostMetadata.sol): Smart contract that holds metadata (including the onchain image SVG) for the post NFTs
 - [IggyPostEnumeration.sol](IggyPostEnumeration.sol): Smart contract that stores stats/analytics (should be replaced with The Graph in the future)
+
+For the `.op` domain docs please refer to the Punk Domains documentation: https://docs.punk.domains/ 
+
+--
+
+_Note that all code under product names Opti Social, Iggy, and Punk Domains, has been developed by the Punk Domains core team._

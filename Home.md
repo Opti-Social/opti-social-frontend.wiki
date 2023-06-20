@@ -5,6 +5,17 @@
 - Code: https://github.com/Opti-Social/opti-social-frontend 
 - Website: https://opti.social/ 
 
+## Tech Stack
+
+Opti Social is built on top of the following tech stack:
+
+- Optimism (blockchain)
+- IPFS (decentralized file storage)
+- Ceramic Network (decentralized document database)
+- Orbis (web3 social protocol)
+- Iggy (open-source web3 social builder tools)
+- Punk Domains (modular web3 name protocol; `.op` extension is issued through this protocol)
+
 ## Deployed Smart Contracts
 
 ### Goerli Optimism Testnet
